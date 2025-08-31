@@ -1,0 +1,61 @@
+# R语言CNN项目 .gitignore 文件
+
+# R相关文件
+.Rhistory
+.RData
+.Ruserdata
+.Rprofile
+.Renviron
+
+# 输出目录
+data/
+checkpoints/
+plots/
+logs/
+models/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.out
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 虚拟环境
+r-tensorflow/
+.venv/
+venv/
+
+# 大型数据文件
+*.csv
+*.rds
+*.RData
+*.rda
+
+# 模型文件
+*.h5
+*.pb
+*.onnx
+
+# 日志文件
+training.log
+*.log
+
+# 缓存文件
+.cache/
+__pycache__/
+*.pyc
+
+# 其他
+*.bak
+*.backup

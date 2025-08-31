@@ -1,0 +1,23 @@
+# R语言CNN项目依赖包
+# 运行以下命令安装所需包
+
+# 深度学习框架
+install.packages("keras")
+install.packages("tensorflow")
+
+# 数据处理
+install.packages("dplyr")
+install.packages("readr")
+install.packages("caret")
+
+# 可视化
+install.packages("ggplot2")
+install.packages("gridExtra")
+
+# 其他工具
+install.packages("reticulate")
+install.packages("purrr")
+
+# 安装完成后，加载keras
+library(keras)
+install_keras()
